@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "target": "pages",
-  "publicContentVersion": "sha256:c172494b8c4f6a1d16983198147663b17af13348a31e5cf62425723ec632efcf",
-  "itemCount": 8,
+  "publicContentVersion": "sha256:8c8f2e8da47dc64a454d87292240d0943f5d00ab5724bef376f5939cc9703e71",
+  "itemCount": 9,
   "chunks": [
     {
-      "file": "_astro/static-work.BBBdrRsz.js",
-      "sha256": "3f94766b935c0f6c66dc71b414452bb2697ff917891fb7ad42ab9ea038a3c269"
+      "file": "_astro/static-work.DosTChpR.js",
+      "sha256": "0d37a215ec2bfc5fd6dc1a0bf647c8ba13a5a09ac9bc2a23943958af2989d235"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "appCommit": "6e881288260983cde6cd9017226fe60dbc18e86b",
-  "publicContentVersion": "sha256:c172494b8c4f6a1d16983198147663b17af13348a31e5cf62425723ec632efcf",
+  "appCommit": "6eed401261bd0a3336a90725db76d92ad8b7c928",
+  "publicContentVersion": "sha256:8c8f2e8da47dc64a454d87292240d0943f5d00ab5724bef376f5939cc9703e71",
   "files": [
     {
       "path": "CNAME",
@@ -15,24 +15,24 @@
       "sha256": "94d15b12ed9e85cbffb876331c91c11275bd7bce4cfb6dacc47333c1dfc44e37"
     },
     {
+      "path": "_astro/index.CONJzXKH.css",
+      "sha256": "979462dfec70a853506065798b911e3b751f19d485618f0f0cd375943a47260d"
+    },
+    {
       "path": "_astro/index.DFuDomsB.css",
       "sha256": "f5d87f2116c9ff6e07e4c8b9f27baa44ac5716327ac97434964b53b2c3ae9e64"
     },
     {
-      "path": "_astro/index.DXRjOn1G.css",
-      "sha256": "0a037750b1669fc691a9f5d1bc59722c91af7245342b5b813168779ca255d06c"
+      "path": "_astro/index.astro_astro_type_script_index_0_lang.Ca8iKRP5.js",
+      "sha256": "3a03394817aa3e6fe23783e5a111e1d2d527d75f22f40dd3dd710be8e01961b2"
     },
     {
-      "path": "_astro/index.astro_astro_type_script_index_0_lang.DoXeZaFh.js",
-      "sha256": "fceacb053b6062b26c656baac066ecce3bdb413daa41cb56910bd39fe0e67ba1"
+      "path": "_astro/nexara-3d-CTjaK2Eu.Bg_LyWUV.js",
+      "sha256": "c0c8c3c890fc9313f8d2a88cc2593bd10f18a269c26d04fef5ed8d2ea5b3e339"
     },
     {
-      "path": "_astro/nexara-3d-CTjaK2Eu.DG1hEt8w.js",
-      "sha256": "fe0ccfc5037192417c7bd21a3ad1db0f4e64834f2317e54fef9f1fb118ae1278"
-    },
-    {
-      "path": "_astro/nexara-guide.BtqA-jYo.js",
-      "sha256": "8f2d180adc5392bda750839567c6e1bb64de75693336293b5c99b3080a7cbd9a"
+      "path": "_astro/nexara-guide.EgXmUmyy.js",
+      "sha256": "efa669379ad26aa1c69607e2c4436dd3cc4d4585ae04331bbb56d9a3b9b98364"
     },
     {
       "path": "_astro/nexara-head02-v2-DJyG5Sw4.DJyG5Sw4.glb",
@@ -43,12 +43,16 @@
       "sha256": "7644cfa34644c0f8449d12ea3f0b955565f6d773a5e76f9ffdce3c5f2f7e9dc5"
     },
     {
-      "path": "_astro/static-work.BBBdrRsz.js",
-      "sha256": "3f94766b935c0f6c66dc71b414452bb2697ff917891fb7ad42ab9ea038a3c269"
+      "path": "_astro/static-work.DosTChpR.js",
+      "sha256": "0d37a215ec2bfc5fd6dc1a0bf647c8ba13a5a09ac9bc2a23943958af2989d235"
     },
     {
       "path": "index.html",
-      "sha256": "bcba21e06f9af050d61dfba87b98eca622fb913258b19cd073ac24db7d0a3ef0"
+      "sha256": "9742cdf8ed92bb3931fd063ec9c8e2d3385dab03bdcbe9f4568d3bb187f849bb"
+    },
+    {
+      "path": "og-image.jpg",
+      "sha256": "47290320a25eebf861e3bb3d83c382fffb6c967efe65b3e2c85d0dd5e1afa013"
     },
     {
       "path": "vendor/core-energy/README.md",
