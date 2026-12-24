@@ -1,6 +1,6 @@
 {
-  "appCommit": "6eed401261bd0a3336a90725db76d92ad8b7c928",
-  "publicContentVersion": "sha256:8c8f2e8da47dc64a454d87292240d0943f5d00ab5724bef376f5939cc9703e71",
+  "appCommit": "57b58831bb02f881df9062913e9b4f0da6ded22b",
+  "publicContentVersion": "sha256:10174ed2463864d95154bd8e59142d2c4f7ca4dbd6822d95ab7fec92eb7c92c4",
   "files": [
     {
       "path": "CNAME",
@@ -23,16 +23,16 @@
       "sha256": "f5d87f2116c9ff6e07e4c8b9f27baa44ac5716327ac97434964b53b2c3ae9e64"
     },
     {
-      "path": "_astro/index.astro_astro_type_script_index_0_lang.Ca8iKRP5.js",
-      "sha256": "3a03394817aa3e6fe23783e5a111e1d2d527d75f22f40dd3dd710be8e01961b2"
+      "path": "_astro/index.astro_astro_type_script_index_0_lang.DMHcmATP.js",
+      "sha256": "5c965db095ad7e7a3ad181b2ac84bf3af19308db4f8ebb6505937d7e6bca435b"
     },
     {
-      "path": "_astro/nexara-3d-CTjaK2Eu.Bg_LyWUV.js",
-      "sha256": "c0c8c3c890fc9313f8d2a88cc2593bd10f18a269c26d04fef5ed8d2ea5b3e339"
+      "path": "_astro/nexara-3d-CTjaK2Eu.DFtCJ-zu.js",
+      "sha256": "e3667a074ae0a1c701d5eb9a0590614dd5b05d0c12470844e21831159b53f981"
     },
     {
-      "path": "_astro/nexara-guide.EgXmUmyy.js",
-      "sha256": "efa669379ad26aa1c69607e2c4436dd3cc4d4585ae04331bbb56d9a3b9b98364"
+      "path": "_astro/nexara-guide.B-XmXbvB.js",
+      "sha256": "8abaf33ef9a1edbd45819b62b0389e743e4ce1ebbb099bae441d3be30bcc5539"
     },
     {
       "path": "_astro/nexara-head02-v2-DJyG5Sw4.DJyG5Sw4.glb",
@@ -43,12 +43,12 @@
       "sha256": "7644cfa34644c0f8449d12ea3f0b955565f6d773a5e76f9ffdce3c5f2f7e9dc5"
     },
     {
-      "path": "_astro/static-work.DosTChpR.js",
-      "sha256": "0d37a215ec2bfc5fd6dc1a0bf647c8ba13a5a09ac9bc2a23943958af2989d235"
+      "path": "_astro/static-work.CaPDh__l.js",
+      "sha256": "4acddfb803e1792f7b0f2ed97c62d06159371501f4b3303035cefe84a7cc4d2a"
     },
     {
       "path": "index.html",
-      "sha256": "9742cdf8ed92bb3931fd063ec9c8e2d3385dab03bdcbe9f4568d3bb187f849bb"
+      "sha256": "7e04521c848c5608178091bf82bf402a67cdb001b4bea132718370e393fe0f01"
     },
     {
       "path": "og-image.jpg",
