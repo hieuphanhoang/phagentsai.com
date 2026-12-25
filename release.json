@@ -1,5 +1,5 @@
 {
-  "appCommit": "57b58831bb02f881df9062913e9b4f0da6ded22b",
+  "appCommit": "d9afa751fc863bd91b6d3d1c782a95d718d84217",
   "publicContentVersion": "sha256:10174ed2463864d95154bd8e59142d2c4f7ca4dbd6822d95ab7fec92eb7c92c4",
   "files": [
     {
@@ -23,16 +23,16 @@
       "sha256": "f5d87f2116c9ff6e07e4c8b9f27baa44ac5716327ac97434964b53b2c3ae9e64"
     },
     {
-      "path": "_astro/index.astro_astro_type_script_index_0_lang.DMHcmATP.js",
-      "sha256": "5c965db095ad7e7a3ad181b2ac84bf3af19308db4f8ebb6505937d7e6bca435b"
+      "path": "_astro/index.astro_astro_type_script_index_0_lang.B0vLTPTS.js",
+      "sha256": "7897211bf9802064a780514d2e325973289fd24bf80707dbf8e25bb91573c84b"
     },
     {
-      "path": "_astro/nexara-3d-CTjaK2Eu.DFtCJ-zu.js",
-      "sha256": "e3667a074ae0a1c701d5eb9a0590614dd5b05d0c12470844e21831159b53f981"
+      "path": "_astro/nexara-3d-DX1sVK_n.BijASUl_.js",
+      "sha256": "a8c092cf694c1f770ad8e28ff5a86c88f7f25b33731eb4b8e2632f30ce40bebb"
     },
     {
-      "path": "_astro/nexara-guide.B-XmXbvB.js",
-      "sha256": "8abaf33ef9a1edbd45819b62b0389e743e4ce1ebbb099bae441d3be30bcc5539"
+      "path": "_astro/nexara-guide.GGrYfol6.js",
+      "sha256": "d864a1a9f6ad6fbc0c7ae828cde2786b5c7616e6a27a244507be456e7cc71699"
     },
     {
       "path": "_astro/nexara-head02-v2-DJyG5Sw4.DJyG5Sw4.glb",
@@ -43,12 +43,16 @@
       "sha256": "7644cfa34644c0f8449d12ea3f0b955565f6d773a5e76f9ffdce3c5f2f7e9dc5"
     },
     {
-      "path": "_astro/static-work.CaPDh__l.js",
-      "sha256": "4acddfb803e1792f7b0f2ed97c62d06159371501f4b3303035cefe84a7cc4d2a"
+      "path": "_astro/poster-front-dark-CikgrPe5.CikgrPe5.png",
+      "sha256": "b8e29b334305d0387c43a0e0cb9c55cc88e33e70b7992ca14d69ec7a4edd155e"
+    },
+    {
+      "path": "_astro/static-work._pyXMNn1.js",
+      "sha256": "950f049c6ac33275956747c436ec22209808435f3baee500256781f11b1bee57"
     },
     {
       "path": "index.html",
-      "sha256": "7e04521c848c5608178091bf82bf402a67cdb001b4bea132718370e393fe0f01"
+      "sha256": "051240ad439afe40ff2e08fe835ce999072dd78a9217bd72fb8f4f44e13faebc"
     },
     {
       "path": "og-image.jpg",
